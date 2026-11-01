@@ -140,9 +140,9 @@
                     </div>
                 </div>
             </section>
-            <section class="container-md" id="portfolio">
+            <section class="container portfolio-section" id="portfolio">
                 <div class="row grid">
-                    <div class="col-12 col-md-8">
+                    <div class="col-12 portfolio-content">
                         <h3 class="display-4"><span class="highlight">03</span> portfolio</h3>
                         <p class="lead text-center">My portfolio is a collection of projects that reflect my growth as a
                             front‑end
@@ -150,7 +150,7 @@
                             emerging UI designer. Each piece demonstrates my commitment to clean code, thoughtful
                             design, and creating digital experiences that feel intentional and human.</p>
                         </p>
-                        <div class="card mb-3">
+                        <div class="card portfolio-card">
                             <img src="images/soreilapp.png" alt="Weather App" class="img-fluid portfolio-image">
                             <div class="card-body">
                                 <h5 class="card-title">Soreil Weather Forecast.</h5>
@@ -167,7 +167,7 @@
                         </div>
 
 
-                        <div class="card mb-3">
+                        <div class="card portfolio-card">
                             <img src="images/aiquote.png" alt="AI Quote Generator" class="img-fluid portfolio-image">
                             <div class="card-body">
                                 <h5 class="card-title">AI Quote Generator</h5>
@@ -185,7 +185,7 @@
                             </div>
                         </div>
 
-                        <div class="card mb-3">
+                        <div class="card portfolio-card">
                             <img src="images/poemgen.png" alt="AI Poem Generator" class="img-fluid portfolio-image">
                             <div class="card-body">
                                 <h5 class="card-title">AI Poem Generator</h5>
@@ -202,8 +202,9 @@
                                     class="btn btn-outline-dark">View Project</a>
                             </div>
                         </div>
-                        <div class="card mb-3">
-                            <img src="images/worldclock.png" alt="World-Clock" class="img-fluid portfolio-image">
+                        <div class="card portfolio-card">
+                            <img src="images/worldclock.png" alt="World-Clock"
+                                class="img-fluid portfolio-image portfolio-image-worldclock">
                             <div class="card-body">
                                 <h5 class="card-title">World Clock Project</h5>
                                 <p class="card-text lead">A modern world clock application that allows users to track
@@ -223,7 +224,7 @@
                                     class="btn btn-outline-dark">View Project</a>
                             </div>
                         </div>
-                        <div class="card mb-3">
+                        <div class="card portfolio-card">
                             <img src="images/reactweather.png" alt="Weather-Forecast React"
                                 class="img-fluid portfolio-image">
                             <div class="card-body">
@@ -268,27 +269,10 @@
                             </p>
 
                             <h3 class="display-4">Studio Tones</h3>
-                            <div class="row row-cols-2 row-cols-md-3 g-4 my-4" role="group"
-                                aria-label="Studio color palette">
-                                <div class="col">
-                                    <div class="chesspink mx-auto" role="img" aria-label="Chess Pink color swatch">
-                                    </div>
-                                </div>
-                                <div class="col">
-                                    <div class="grey-black mx-auto" role="img"
-                                        aria-label="Maine dark gray color swatch">
-                                    </div>
-                                </div>
-                                <div class="col">
-                                    <div class="pwhite mx-auto" role="img" aria-label="Porcelaine White color swatch">
-                                    </div>
-                                </div>
-                                <div class="col">
-                                    <div class="offpearl mx-auto" role="img" aria-label="Off-Pearl color swatch"></div>
-                                </div>
-                                <div class="col">
-                                    <div class="gray mx-auto" role="img" aria-label="Muted Gray color swatch"></div>
-                                </div>
+                            <div class="brand-images">
+                                <img src="images/colorpalette.png" alt="Pink Grid Colour Palette"
+                                    class="img-fluid studiotones-image my-4">
+                                <img src="images/pearls.png" class="img-fluid pearls-image my-4">
                             </div>
 
                             <ul class="lead list-unstyled tones p-4 rounded">
@@ -302,8 +286,6 @@
                                 <li><span class="muted">Muted</span> + <span class="maine">Maine</span> → modern
                                     precision</li>
                             </ul>
-
-                            <img src="images/pearls.png" class="img-fluid pearls-image my-4">
                         </div>
                     </div>
                 </div>
@@ -363,12 +345,12 @@
                             </div>
                             <div class="text-center my-5 bubble">
                                 <h5 class=" display-3">Concept Notes</h5>
-                                <em class="concept-notes">
+                                <div class="concept-notes">
                                     <p class="lead">soft precision · modern detail · feminine nuance · editorial calm
                                         ·
                                         intentional clarity
                                     </p>
-                                </em>
+                                </div>
                             </div>
 
                             <p class="lead my-5">
