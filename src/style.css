@@ -273,6 +273,9 @@ li {
 .about-image {
   border-radius: 16rem;
   border: 5px solid #f7bce3;
+  width: 35em;
+  display: block;
+  margin: 0 auto;
 }
 
 .pinkphone-image {
