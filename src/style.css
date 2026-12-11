@@ -290,6 +290,10 @@ li {
   width: 96%;
   max-width: 1600px;
 }
+.portfolio-section {
+  justify-content: center;
+  align-items: center;
+}
 
 .card {
   border: none;
@@ -362,8 +366,11 @@ li {
 .portfolio-image {
   width: 100%;
   height: clamp(240px, 30vw, 400px);
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 15px 15px 0 0;
+  display: block;
+  margin-inline: auto;
+  margin: 30px;
 }
 
 .portfolio-image-worldclock {
