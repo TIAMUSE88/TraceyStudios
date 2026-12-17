@@ -375,7 +375,11 @@ li {
   margin-inline: auto;
   margin: 30px;
 }
-
+.portfolio-image {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+}
 .portfolio-image-worldclock {
   object-fit: contain;
 }
@@ -404,29 +408,39 @@ btn:hover {
    04 - BRAND
 ================================ */
 
-.col-md-4 {
-  text-align: center;
-}
-
 .tagline {
   margin-top: 2rem;
+  font-style: italic;
+  font-size: 30px;
+}
+.pinkgrid-image {
+  width: 30em;
+  border: 3px solid var(--accent-color);
+  border-radius: 32px;
+}
+.studio-tones {
+  font-size: 40px;
+}
+.color-palette {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  margin-bottom: 5em;
 }
 
-.studiotones {
-  width: 65em;
-  position: contain;
+.grid {
+  border-radius: 20px;
 }
-.brand-images {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-.pearls-image {
-  width: 10rem;
+
+.grid img {
+  display: block;
+  width: 100%;
   height: auto;
 }
+
 .tones {
   text-align: center;
   font-size: 18px;
@@ -442,12 +456,7 @@ btn:hover {
   margin-bottom: 5rem;
   font-size: 14px;
 }
-.studiotones-image {
-  margin-top: 2rem;
-  width: 500px;
-  max-width: 100%;
-  height: auto;
-}
+
 .pink {
   font-weight: bold;
   color: #e85999;
@@ -486,7 +495,7 @@ INSPO
 }
 
 ul.tones {
-  background-color: #8199948f;
+  background-color: #81999450;
 }
 .pink {
   padding: 0.5rem 1rem;
@@ -514,26 +523,6 @@ ul.tones {
   margin-top: 20px;
 }
 
-.notes {
-  background-color: var(--wool);
-  padding: 30px 20px;
-  border-radius: 12px;
-  box-shadow: var(--shadow);
-  font-weight: light;
-}
-
-.concept-notes {
-  font-size: 1.2rem;
-  font-family:
-    "Segoe UI",
-    -apple-system,
-    BlinkMacSystemFont,
-    Roboto,
-    "Helvetica Neue",
-    Arial,
-    sans-serif;
-  border-radius: 12px;
-}
 /* ================================
    05 - CONTACT
 ================================ */
@@ -583,6 +572,11 @@ footer {
   text-align: center;
   margin-top: 200px; /* default for mobile/tablets */
   width: 100%;
+}
+
+a {
+  color: #db2ba0;
+  text-decoration: dotted;
 }
 
 @media (max-width: 540px) {
